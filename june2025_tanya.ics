@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tanya Matrix//Астрокалендарь Июнь 2025//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🌙 Астрокалендарь Тани Матрицы
+X-WR-CALDESC:Важные астрологические даты июня — от @TanyaMatrix
+X-WR-TIMEZONE:Europe/Moscow
+X-APPLE-CALENDAR-COLOR:#7E1F2C
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250601
+DTEND;VALUE=DATE:20250602
+SUMMARY:☿ Меркурий входит в Рак
+DESCRIPTION:Мышление становится эмоциональным. Решения принимаются сердцем — это не плохо, но важно не путать «чувствую» с «знаю». До 26 июня. Подписывайся: @TanyaMatrix
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250609
+DTEND;VALUE=DATE:20250610
+SUMMARY:💫 Венера + Юпитер в Раке — ЛУЧШИЙ ДЕНЬ ГОДА
+DESCRIPTION:Один из лучших дней года для финансовых решений, связанных с домом, семьёй, долгосрочными вложениями. В отношениях — пик нежности и притяжения. Что начнётся или укрепится сегодня — с очень хорошим потенциалом. @TanyaMatrix
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250613
+DTEND;VALUE=DATE:20250614
+SUMMARY:♀️ Венера входит во Льва
+DESCRIPTION:Хочется блистать, нравиться, быть замеченной. Нормально. Пользуйся 😄 Венера во Льве до 10 июля. @TanyaMatrix
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250614
+DTEND;VALUE=DATE:20250615
+SUMMARY:🎇 Новолуние в Близнецах
+DESCRIPTION:Загадывай желания в теме: общение, контент, обучение, ближайшее окружение. Хороший момент для новых начинаний в сфере информации и связей. @TanyaMatrix
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250617
+DTEND;VALUE=DATE:20250618
+SUMMARY:⚡ Венера оппозиция Плутон
+DESCRIPTION:Острый момент в отношениях. Может вскрыться что-то скрытое, могут быть тяжёлые разговоры. Это не разрушение — это очищение. Не паникуй, но будь честна с собой. @TanyaMatrix
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250621
+DTEND;VALUE=DATE:20250622
+SUMMARY:☀️ Летнее солнцестояние. Солнце в Рак
+DESCRIPTION:Энергия разворачивается внутрь: дом, близкие, корни, ощущение «где я и зачем». Точка перехода года. Хороший момент для расстановки приоритетов. @TanyaMatrix
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250628
+DTEND;VALUE=DATE:20250629
+SUMMARY:🚀 Марс секстиль Юпитер
+DESCRIPTION:Энергия и удача работают вместе. Хороший день для смелых шагов, запусков, переговоров. Действуй — результат будет. @TanyaMatrix
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250629
+DTEND;VALUE=DATE:20250630
+SUMMARY:🌕 Полнолуние в Козероге + ☿ Меркурий ретро
+DESCRIPTION:ПОЛНОЛУНИЕ: Кульминация в теме карьеры, репутации, публичности. Что посеяла в январе — увидишь результат.\n\nМЕРКУРИЙ РЕТРО до 23 июля: Перечитывай договоры, не торопись с решениями на эмоциях. Новые договоры, крупные покупки и запуски лучше сделать до 27-го или уже после 23 июля. Старые люди могут вернуться. @TanyaMatrix
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250630
+DTEND;VALUE=DATE:20250701
+SUMMARY:♌️ ЮПИТЕР во ЛЬВЕ — Новая эра!
+DESCRIPTION:Впервые с 2014 года! Для тех, кто в публичном поле — блог, экспертность, сцена — это прямой апгрейд. Сезон признания начинается. Юпитер во Льве до июля 2026. Большая тема — Таня напишет отдельно: @TanyaMatrix
+END:VEVENT
+
+END:VCALENDAR
